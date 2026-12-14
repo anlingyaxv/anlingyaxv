@@ -1,4 +1,4 @@
-# 你好，我是 anlingyaxv 👋
+# 你好，我是 Evenplum 👋
 
 白天折腾 AI 短剧，晚上折腾工具。
 
@@ -70,7 +70,7 @@ MIT 许可，随便用。装法在 [README](https://github.com/anlingyaxv/shotfr
 
 ## 找我
 
-- GitHub: [@anlingyaxv](https://github.com/anlingyaxv)
+- GitHub: [Evenplum（@anlingyaxv）](https://github.com/anlingyaxv)
 - 有问题直接开 Issue，比私信快
 
 > Where possible begins.
